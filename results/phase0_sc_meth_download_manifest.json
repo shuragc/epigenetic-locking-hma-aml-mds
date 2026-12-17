@@ -1,0 +1,1922 @@
+[
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324446_CLP_1_D1_14_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1386234
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324443_CLP_1_D1_10_R1.txt.gz",
+    "status": "OK",
+    "bytes": 895739
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324445_CLP_1_D1_13_R1.txt.gz",
+    "status": "OK",
+    "bytes": 638713
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324444_CLP_1_D1_11_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1240835
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324447_CLP_1_D1_15_R1.txt.gz",
+    "status": "OK",
+    "bytes": 945156
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324448_CLP_1_D1_16_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1297038
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324449_CLP_1_D1_17_R1.txt.gz",
+    "status": "OK",
+    "bytes": 794972
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324450_CLP_1_D1_18_R1.txt.gz",
+    "status": "OK",
+    "bytes": 838744
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324451_CLP_1_D1_19_R1.txt.gz",
+    "status": "OK",
+    "bytes": 511164
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324452_CLP_1_D1_1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1320478
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324453_CLP_1_D1_20_R1.txt.gz",
+    "status": "OK",
+    "bytes": 524702
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324454_CLP_1_D1_22_R1.txt.gz",
+    "status": "OK",
+    "bytes": 930856
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324455_CLP_1_D1_23_R1.txt.gz",
+    "status": "OK",
+    "bytes": 650513
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324456_CLP_1_D1_24_R1.txt.gz",
+    "status": "OK",
+    "bytes": 459018
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324457_CLP_1_D1_2_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1306748
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324458_CLP_1_D1_3_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1180687
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324460_CLP_1_D1_5_R1.txt.gz",
+    "status": "OK",
+    "bytes": 808282
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324459_CLP_1_D1_4_R1.txt.gz",
+    "status": "OK",
+    "bytes": 407755
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324462_CLP_1_D1_7_R1.txt.gz",
+    "status": "OK",
+    "bytes": 800008
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324461_CLP_1_D1_6_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1068618
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324497_CMP_1_D2_10_R1.txt.gz",
+    "status": "OK",
+    "bytes": 539987
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324463_CLP_1_D1_9_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1401458
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324498_CMP_1_D2_11_R1.txt.gz",
+    "status": "OK",
+    "bytes": 801701
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324499_CMP_1_D2_12_R1.txt.gz",
+    "status": "OK",
+    "bytes": 666074
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324501_CMP_1_D2_14_R1.txt.gz",
+    "status": "OK",
+    "bytes": 449170
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324500_CMP_1_D2_13_R1.txt.gz",
+    "status": "OK",
+    "bytes": 661749
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324502_CMP_1_D2_15_R1.txt.gz",
+    "status": "OK",
+    "bytes": 530487
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324503_CMP_1_D2_18_R1.txt.gz",
+    "status": "OK",
+    "bytes": 529752
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324504_CMP_1_D2_1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 858409
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324505_CMP_1_D2_20_R1.txt.gz",
+    "status": "OK",
+    "bytes": 626185
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324506_CMP_1_D2_21_R1.txt.gz",
+    "status": "OK",
+    "bytes": 499373
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324508_CMP_1_D2_2_R1.txt.gz",
+    "status": "OK",
+    "bytes": 593635
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324507_CMP_1_D2_23_R1.txt.gz",
+    "status": "OK",
+    "bytes": 411968
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324509_CMP_1_D2_3_R1.txt.gz",
+    "status": "OK",
+    "bytes": 688257
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324510_CMP_1_D2_4_R1.txt.gz",
+    "status": "OK",
+    "bytes": 874756
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324511_CMP_1_D2_5_R1.txt.gz",
+    "status": "OK",
+    "bytes": 637814
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324512_CMP_1_D2_6_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1001231
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324513_CMP_1_D2_7_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1145142
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324514_CMP_1_D2_8_R1.txt.gz",
+    "status": "OK",
+    "bytes": 893842
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324515_CMP_1_D2_9_R1.txt.gz",
+    "status": "OK",
+    "bytes": 829679
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324550_GMP_1_D1_12_R1.txt.gz",
+    "status": "OK",
+    "bytes": 952083
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324549_GMP_1_D1_10_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1578656
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324551_GMP_1_D1_13_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1692646
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324552_GMP_1_D1_14_R1.txt.gz",
+    "status": "OK",
+    "bytes": 2199104
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324554_GMP_1_D1_16_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1573225
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324553_GMP_1_D1_15_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1672836
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324555_GMP_1_D1_17_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1544515
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324556_GMP_1_D1_18_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1099483
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324557_GMP_1_D1_19_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1804434
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324558_GMP_1_D1_1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1331587
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324559_GMP_1_D1_20_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1601702
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324560_GMP_1_D1_21_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1637144
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324561_GMP_1_D1_22_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1389649
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324562_GMP_1_D1_23_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1155827
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324563_GMP_1_D1_24_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1517162
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324564_GMP_1_D1_2_R1.txt.gz",
+    "status": "OK",
+    "bytes": 842814
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324565_GMP_1_D1_4_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1719964
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324566_GMP_1_D1_5_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1443368
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324567_GMP_1_D1_6_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1927698
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324568_GMP_1_D1_7_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1222648
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324625_HSC_1_D4_11_R1.txt.gz",
+    "status": "OK",
+    "bytes": 825128
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324570_GMP_1_D1_9_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1607677
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324569_GMP_1_D1_8_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1792477
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324626_HSC_1_D4_12_R1.txt.gz",
+    "status": "OK",
+    "bytes": 2624777
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324627_HSC_1_D4_13_R1.txt.gz",
+    "status": "OK",
+    "bytes": 871304
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324628_HSC_1_D4_14_R1.txt.gz",
+    "status": "OK",
+    "bytes": 475149
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324630_HSC_1_D4_16_R1.txt.gz",
+    "status": "OK",
+    "bytes": 492998
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324629_HSC_1_D4_15_R1.txt.gz",
+    "status": "OK",
+    "bytes": 726422
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324631_HSC_1_D4_17_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1208073
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324632_HSC_1_D4_18_R1.txt.gz",
+    "status": "OK",
+    "bytes": 624517
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324634_HSC_1_D4_21_R1.txt.gz",
+    "status": "OK",
+    "bytes": 811596
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324633_HSC_1_D4_1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 2371674
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324635_HSC_1_D4_24_R1.txt.gz",
+    "status": "OK",
+    "bytes": 629730
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324636_HSC_1_D4_2_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1130786
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324637_HSC_1_D4_3_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1793920
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324638_HSC_1_D4_4_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1943832
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324639_HSC_1_D4_5_R1.txt.gz",
+    "status": "OK",
+    "bytes": 2090246
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324642_HSC_1_D4_9_R1.txt.gz",
+    "status": "OK",
+    "bytes": 844811
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324640_HSC_1_D4_6_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1749692
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324641_HSC_1_D4_7_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1836494
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324815_MLP0_1_D1_10_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1378044
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324817_MLP0_1_D1_12_R1.txt.gz",
+    "status": "OK",
+    "bytes": 842423
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324816_MLP0_1_D1_11_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1226210
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324818_MLP0_1_D1_13_R1.txt.gz",
+    "status": "OK",
+    "bytes": 882201
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324819_MLP0_1_D1_14_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1082025
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324820_MLP0_1_D1_15_R1.txt.gz",
+    "status": "OK",
+    "bytes": 818675
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324822_MLP0_1_D1_17_R1.txt.gz",
+    "status": "OK",
+    "bytes": 990544
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324823_MLP0_1_D1_18_R1.txt.gz",
+    "status": "OK",
+    "bytes": 680406
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324821_MLP0_1_D1_16_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1149012
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324824_MLP0_1_D1_19_R1.txt.gz",
+    "status": "OK",
+    "bytes": 923316
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324825_MLP0_1_D1_1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1290102
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324827_MLP0_1_D1_21_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1031441
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324826_MLP0_1_D1_20_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1044137
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324828_MLP0_1_D1_22_R1.txt.gz",
+    "status": "OK",
+    "bytes": 855358
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324829_MLP0_1_D1_23_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1025995
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324830_MLP0_1_D1_24_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1032316
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324833_MLP0_1_D1_4_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1025093
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324832_MLP0_1_D1_3_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1351413
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324835_MLP0_1_D1_6_R1.txt.gz",
+    "status": "OK",
+    "bytes": 587742
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324834_MLP0_1_D1_5_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1416246
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324831_MLP0_1_D1_2_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1748739
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324836_MLP0_1_D1_7_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1018904
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324837_MLP0_1_D1_8_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1221377
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324977_MPP_1_D4_11_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1478389
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324838_MLP0_1_D1_9_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1190672
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324978_MPP_1_D4_12_R1.txt.gz",
+    "status": "OK",
+    "bytes": 656449
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324979_MPP_1_D4_13_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1309165
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324980_MPP_1_D4_14_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1102961
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324982_MPP_1_D4_17_R1.txt.gz",
+    "status": "OK",
+    "bytes": 508814
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324981_MPP_1_D4_15_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1222112
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324983_MPP_1_D4_19_R1.txt.gz",
+    "status": "OK",
+    "bytes": 840832
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324984_MPP_1_D4_20_R1.txt.gz",
+    "status": "OK",
+    "bytes": 603051
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324985_MPP_1_D4_21_R1.txt.gz",
+    "status": "OK",
+    "bytes": 814893
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324986_MPP_1_D4_22_R1.txt.gz",
+    "status": "OK",
+    "bytes": 726010
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324988_MPP_1_D4_2_R1.txt.gz",
+    "status": "OK",
+    "bytes": 961678
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324987_MPP_1_D4_23_R1.txt.gz",
+    "status": "OK",
+    "bytes": 765377
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324990_MPP_1_D4_4_R1.txt.gz",
+    "status": "OK",
+    "bytes": 886254
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324989_MPP_1_D4_3_R1.txt.gz",
+    "status": "OK",
+    "bytes": 839735
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324991_MPP_1_D4_5_R1.txt.gz",
+    "status": "OK",
+    "bytes": 646448
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324992_MPP_1_D4_6_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1309758
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324993_MPP_1_D4_7_R1.txt.gz",
+    "status": "OK",
+    "bytes": 1007010
+  },
+  {
+    "batch": "GSE87196_scWGBS",
+    "file": "GSM2324994_MPP_1_D4_8_R1.txt.gz",
+    "status": "OK",
+    "bytes": 832589
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069504_10C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 417995
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069505_10D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 280492
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069503_10B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6550404
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069507_10F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5567962
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069509_10H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 228390
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069510_11A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4537102
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069508_10G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5759313
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069502_10A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9033327
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069506_10E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 12211634
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069513_11D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4942573
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069511_11B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4855759
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069512_11C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5807376
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069517_11H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 541916
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069514_11E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 15364798
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069516_11G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5456393
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069515_11F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10579861
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069518_12A_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6809967
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069519_12B_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6241105
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069522_12E_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5886373
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069523_12F_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8707005
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069524_12G_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6932847
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069527_1B_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6450767
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069528_1C_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5674017
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069530_1E_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5087083
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069529_1D_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7183371
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069531_1F_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5336631
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069532_1G_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6762572
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069520_12C_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 11318781
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069534_2A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4972721
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069533_1H_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6971760
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069535_2B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5232193
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069536_2C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7764243
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069537_2D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6679588
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069538_2E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10056815
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069541_2H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 344091
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069540_2G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6553720
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069539_2F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10169255
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069542_3A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5367799
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069544_3C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 2351957
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069543_3B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4762321
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069545_3D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3406036
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069547_3F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5513639
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069546_3E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7452511
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069549_3H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 154726
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069548_3G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6180540
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069552_4C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4714176
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069550_4A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9483538
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069551_4B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6615321
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069553_4D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 2264931
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069554_4E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8224754
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069555_4F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10334922
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069557_4H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 269733
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069556_4G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5265269
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069521_12D_Unt_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7648497
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069558_5A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6242741
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069559_5B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4541470
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069560_5C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6223629
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069561_5D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3479236
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069562_5E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 2808572
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069565_5H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 193808
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069563_5F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 11937955
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069568_6C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4365763
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069566_6A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10374207
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069564_5G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 13281976
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069567_6B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8368475
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069571_6F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 162666
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069569_6D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3394682
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069573_6H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 203573
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069570_6E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9485236
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069572_6G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4354162
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069574_7A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5153387
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069577_7D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 2349438
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069576_7C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4286644
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069575_7B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7130180
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069578_7E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 19486805
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069581_7H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 229206
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069579_7F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5283607
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069580_7G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10720891
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069584_8C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4741202
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069583_8B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5532490
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069582_8A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9143124
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069585_8D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7372953
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069587_8F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 186388
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069589_8H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 416860
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069591_9B_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4407355
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069590_9A_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6621973
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069593_9D_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 195594
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069588_8G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7424201
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069592_9C_DAC_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8651164
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069595_9F_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 11025504
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069597_9H_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 366991
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069596_9G_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6398821
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069594_9E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9585456
+  },
+  {
+    "batch": "GSE255339_P060320",
+    "file": "GSM8069586_8E_AZA_060320_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 13055501
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2324976_MPPbm_1000_D2_R1.txt.gz",
+    "status": "OK",
+    "bytes": 36453792
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2324652_HSC_1000_D4_R1.txt.gz",
+    "status": "OK",
+    "bytes": 39006304
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2324624_HSCbm_1000_D1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 45526505
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2325005_MPP_1000_D4_R1.txt.gz",
+    "status": "OK",
+    "bytes": 67513828
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2324848_MLP0_1000_D1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 59321962
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2324581_GMP_1000_D1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 52998056
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2324537_CMP_1000_D1_R2.txt.gz",
+    "status": "OK",
+    "bytes": 63689321
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2324733_MEP_1000_D1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 68773256
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2325066_Mono_1000_D1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 59823454
+  },
+  {
+    "batch": "GSE87196_1000cell",
+    "file": "GSM2325072_Neut_1000_D1_R1.txt.gz",
+    "status": "OK",
+    "bytes": 68958599
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069696_10C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 436092
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069697_10D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4409550
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069694_10A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9568296
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069695_10B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 11859805
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069698_10E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6397914
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069701_10H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6221097
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069699_10F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6278051
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069700_10G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7143387
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069702_11A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4093895
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069704_11C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3989927
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069703_11B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4658860
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069705_11D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4086324
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069706_11E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5314487
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069709_11H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3969911
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069708_11G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5736591
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069707_11F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7925850
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069710_12A_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6790409
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069712_12C_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6790603
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069711_12B_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6124906
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069713_12D_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8057785
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069714_12E_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5913843
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069715_12F_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7205310
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069716_12G_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6055388
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069719_1B_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6602860
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069720_1C_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7722313
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069721_1D_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6163139
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069722_1E_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5205824
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069723_1F_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8326599
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069724_1G_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6323170
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069726_2A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6096130
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069725_1H_Unt_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8783310
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069728_2C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5463367
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069727_2B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10788614
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069729_2D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5109388
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069730_2E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6766977
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069732_2G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6318879
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069731_2F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 15154946
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069733_2H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7646161
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069734_3A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5224883
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069735_3B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7206818
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069736_3C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5134830
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069737_3D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8061300
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069738_3E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7060439
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069739_3F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9502380
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069740_3G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6527044
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069741_3H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9952548
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069742_4A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6506930
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069744_4C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5089201
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069743_4B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10233333
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069745_4D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4965917
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069749_4H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3687413
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069747_4F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7119643
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069748_4G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9688399
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069751_5B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5665195
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069752_5C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6334810
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069750_5A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10823880
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069746_4E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 29392048
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069753_5D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6312546
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069754_5E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5706168
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069756_5G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3997948
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069755_5F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 13191452
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069758_6A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9695995
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069757_5H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 10940489
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069759_6B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6773430
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069760_6C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4523362
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069762_6E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6141444
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069763_6F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6061243
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069761_6D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7888709
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069765_6H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8248086
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069766_7A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4598726
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069767_7B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5154669
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069764_6G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 23557649
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069769_7D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 501888
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069768_7C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4169079
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069770_7E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3418719
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069771_7F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4965361
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069773_7H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4270700
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069772_7G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4399248
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069774_8A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3743038
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069776_8C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4275468
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069777_8D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 3840073
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069775_8B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 4732329
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069778_8E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8650614
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069780_8G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6146404
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069781_8H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5758455
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069779_8F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5743002
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069782_9A_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 5906350
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069784_9C_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 164699
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069785_9D_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6738322
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069783_9B_DAC_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8212369
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069786_9E_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 6143871
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069787_9F_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 8133752
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069789_9H_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 7260374
+  },
+  {
+    "batch": "GSE255339_P250620",
+    "file": "GSM8069788_9G_AZA_250620_cytosine.NOMe.CpG.cov.gz",
+    "status": "OK",
+    "bytes": 9893634
+  }
+]

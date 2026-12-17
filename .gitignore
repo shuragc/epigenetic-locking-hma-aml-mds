@@ -1,0 +1,23 @@
+# OS / Cloud sync metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Office temporary lock files
+~$*
+*.tmp
+*.bak
+
+# Python / R cache & local environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local secrets (never commit)
+.env
+.zenodo-pub.json

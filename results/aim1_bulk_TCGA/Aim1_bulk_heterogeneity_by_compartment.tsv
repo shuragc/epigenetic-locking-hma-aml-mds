@@ -1,0 +1,16 @@
+compartment	group	n	med_meth_sd	med_meth_iqr	pct_bimodal	med_rho_raw	med_rho_adj	med_partial_r2
+Promoter_CGI	Core_Favorable	216	0.0042	0.005	27.8	-0.032	-0.014	0.0043
+Promoter_NonCGI	Core_Favorable	235	0.0584	0.0347	56.6	-0.029	-0.03	0.0067
+UTR5_1stExon	Core_Favorable	252	0.0071	0.0069	35.7	-0.033	-0.028	0.005
+Gene_Body	Core_Favorable	256	0.0346	0.0287	46.1	0.003	-0.024	0.0062
+Enhancer	Core_Favorable	159	0.0459	0.0393	57.2	-0.011	-0.031	0.0084
+Promoter_NonCGI	Matched_Background	461	0.0737	0.0463	52.1	-0.036	-0.041	0.0081
+Gene_Body	Matched_Background	496	0.0401	0.0328	44.6	-0.043	-0.03	0.0083
+UTR5_1stExon	Matched_Background	500	0.0148	0.0097	41.4	-0.034	-0.034	0.0072
+Enhancer	Matched_Background	293	0.0615	0.0485	60.4	-0.017	-0.006	0.0089
+Promoter_CGI	Matched_Background	380	0.0054	0.0055	35	-0.023	-0.022	0.0051
+Promoter_CGI	Core_Adverse	218	0.0395	0.0094	68.3	-0.138	-0.095	0.0134
+Promoter_NonCGI	Core_Adverse	294	0.1118	0.0838	67.3	-0.148	-0.109	0.0184
+UTR5_1stExon	Core_Adverse	310	0.0731	0.0252	69.7	-0.167	-0.141	0.0241
+Gene_Body	Core_Adverse	314	0.0634	0.0462	54.5	-0.067	-0.045	0.0163
+Enhancer	Core_Adverse	240	0.0656	0.0528	57.5	-0.061	-0.03	0.0148

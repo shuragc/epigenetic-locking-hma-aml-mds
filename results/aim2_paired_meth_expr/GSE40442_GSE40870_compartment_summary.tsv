@@ -1,0 +1,11 @@
+compartment	group	n_genes	med_dMeth_DAC	med_dMeth_AraC	med_dExpr_DAC	med_dExpr_AraC	across_gene_rho_dM_dE_DAC	across_gene_p_DAC	across_gene_rho_DACspec	med_within_gene_pt_rho
+Promoter_CGI	Core_Favorable	144	-2e-04	0.0022	-0.0015	-0.0385	0.021	0.802	-0.058	0
+Promoter_NonCGI	Core_Favorable	162	-0.0139	0.0032	-0.0034	-0.0724	-0.052	0.511	-0.044	0.095
+UTR5_1stExon	Core_Favorable	169	-0.0018	0.0025	-0.002	-0.0415	0.004	0.957	0.046	0.024
+Gene_Body	Core_Favorable	176	-0.054	0.0012	-0.0015	-0.0471	-0.132	0.0813	0.018	0.06
+Enhancer	Core_Favorable	118	-0.0642	7e-04	-0.0173	-0.0585	-0.233	0.0114	-0.15	-0.083
+Promoter_CGI	Core_Adverse	152	-0.0017	0.0025	-0.0104	0.0272	-0.065	0.427	-0.016	-0.036
+Promoter_NonCGI	Core_Adverse	212	-0.0209	0.0024	0.0346	0.114	-0.021	0.764	-0.049	0
+UTR5_1stExon	Core_Adverse	214	-0.0036	0.0028	0.0267	0.0726	-0.113	0.098	0.024	0.012
+Gene_Body	Core_Adverse	223	-0.063	0.001	0.0309	0.1017	0.045	0.507	0.116	-0.048
+Enhancer	Core_Adverse	177	-0.0641	0.0013	0.0208	0.0923	-0.04	0.593	0.017	0

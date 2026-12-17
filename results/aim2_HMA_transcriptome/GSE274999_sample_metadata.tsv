@@ -1,0 +1,53 @@
+gsm	title	sample_id	disease	response	treatment	patient	timepoint	is_post
+GSM8464173	P24_C1D1 [RNA-Seq]	JT184	AML	non-responder	Diagnosis	P24	C1D1	FALSE
+GSM8464174	P24_C1D8 [RNA-Seq]	JT185	AML	non-responder	injected azacitidine x 7 days	P24	C1D8	TRUE
+GSM8464175	P19_C1D1 [RNA-Seq]	JT186	CMML	responder	Diagnosis	P19	C1D1	FALSE
+GSM8464176	P19_C1D8 [RNA-Seq]	JT187	CMML	responder	injected azacitidine x 7 days	P19	C1D8	TRUE
+GSM8464177	P04_C1D1 [RNA-Seq]	JT188	AML	responder	Diagnosis	P04	C1D1	FALSE
+GSM8464178	P04_C1D8 [RNA-Seq]	JT189	AML	responder	injected azacitidine x 7 days	P04	C1D8	TRUE
+GSM8464179	P27_C1D1 [RNA-Seq]	JT190	MDS	non-responder	Diagnosis	P27	C1D1	FALSE
+GSM8464180	P27_C1D8 [RNA-Seq]	JT191	MDS	non-responder	injected azacitidine x 7 days	P27	C1D8	TRUE
+GSM8464181	P09_C1D1 [RNA-Seq]	JT192	MDS	non-responder	Diagnosis	P09	C1D1	FALSE
+GSM8464182	P09_C1D8 [RNA-Seq]	JT193	MDS	non-responder	injected azacitidine x 7 days	P09	C1D8	TRUE
+GSM8464183	P09_C7D1 [RNA-Seq]	JT194	MDS	non-responder	injected azacitidine x 6 cycles plus with no drug	P09	C7D1	TRUE
+GSM8464184	P09_C7D22 [RNA-Seq]	JT195	MDS	non-responder	oral azacitidine x 21 days	P09	C7D22	TRUE
+GSM8464185	P38_C1D1 [RNA-Seq]	JT196	MDS	non-responder	Diagnosis	P38	C1D1	FALSE
+GSM8464186	P38_C1D8 [RNA-Seq]	JT197	MDS	non-responder	injected azacitidine x 7 days	P38	C1D8	TRUE
+GSM8464187	P10_C1D1 [RNA-Seq]	JT198	MDS	responder	Diagnosis	P10	C1D1	FALSE
+GSM8464188	P10_C1D8 [RNA-Seq]	JT199	MDS	responder	injected azacitidine x 7 days	P10	C1D8	TRUE
+GSM8464189	P10_C7D1 [RNA-Seq]	JT200	MDS	responder	injected azacitidine x 6 cycles plus with no drug	P10	C7D1	TRUE
+GSM8464190	P10_C7D22 [RNA-Seq]	JT201	MDS	responder	oral azacitidine x 21 days	P10	C7D22	TRUE
+GSM8464191	P16_C1D1 [RNA-Seq]	JT202	CMML	non-responder	Diagnosis	P16	C1D1	FALSE
+GSM8464192	P16_C1D8 [RNA-Seq]	JT203	CMML	non-responder	injected azacitidine x 7 days	P16	C1D8	TRUE
+GSM8464193	P16_C7D1 [RNA-Seq]	JT204	CMML	non-responder	injected azacitidine x 6 cycles plus with no drug	P16	C7D1	TRUE
+GSM8464194	P16_C7D22 [RNA-Seq]	JT205	CMML	non-responder	oral azacitidine x 21 days	P16	C7D22	TRUE
+GSM8464195	P14_C1D1 [RNA-Seq]	JT206	AML	responder	Diagnosis	P14	C1D1	FALSE
+GSM8464196	P14_C1D8 [RNA-Seq]	JT207	AML	responder	injected azacitidine x 7 days	P14	C1D8	TRUE
+GSM8464197	P01_C1D1 [RNA-Seq]	JT208	MDS	responder	Diagnosis	P01	C1D1	FALSE
+GSM8464198	P01_C1D8 [RNA-Seq]	JT209	MDS	responder	injected azacitidine x 7 days	P01	C1D8	TRUE
+GSM8464199	P28_C1D1 [RNA-Seq]	JT210	MDS	non-responder	Diagnosis	P28	C1D1	FALSE
+GSM8464200	P28_C1D8 [RNA-Seq]	JT211	MDS	non-responder	injected azacitidine x 7 days	P28	C1D8	TRUE
+GSM8464201	P15_C1D1 [RNA-Seq]	JT212	MDS	responder	Diagnosis	P15	C1D1	FALSE
+GSM8464202	P15_C1D8 [RNA-Seq]	JT213	MDS	responder	injected azacitidine x 7 days	P15	C1D8	TRUE
+GSM8464203	P15_C7D1 [RNA-Seq]	JT214	MDS	responder	injected azacitidine x 6 cycles plus with no drug	P15	C7D1	TRUE
+GSM8464204	P15_C7D22 [RNA-Seq]	JT215	MDS	responder	oral azacitidine x 21 days	P15	C7D22	TRUE
+GSM8464205	P17_C1D1 [RNA-Seq]	JT216	MDS	responder	Diagnosis	P17	C1D1	FALSE
+GSM8464206	P17_C1D8 [RNA-Seq]	JT217	MDS	responder	injected azacitidine x 7 days	P17	C1D8	TRUE
+GSM8464207	P17_C7D1 [RNA-Seq]	JT218	MDS	responder	injected azacitidine x 6 cycles plus with no drug	P17	C7D1	TRUE
+GSM8464208	P17_C7D22 [RNA-Seq]	JT219	MDS	responder	oral azacitidine x 21 days	P17	C7D22	TRUE
+GSM8464209	P18_C1D1 [RNA-Seq]	JT220	MDS	responder	Diagnosis	P18	C1D1	FALSE
+GSM8464210	P18_C1D8 [RNA-Seq]	JT221	MDS	responder	injected azacitidine x 7 days	P18	C1D8	TRUE
+GSM8464211	P22_C1D1 [RNA-Seq]	JT222	AML	non-responder	Diagnosis	P22	C1D1	FALSE
+GSM8464212	P22_C1D8 [RNA-Seq]	JT223	AML	non-responder	injected azacitidine x 7 days	P22	C1D8	TRUE
+GSM8464213	P22_C7D1 [RNA-Seq]	JT224	AML	non-responder	injected azacitidine x 6 cycles plus with no drug	P22	C7D1	TRUE
+GSM8464214	P22_C7D22 [RNA-Seq]	JT225	AML	non-responder	oral azacitidine x 21 days	P22	C7D22	TRUE
+GSM8464215	P25_C1D1 [RNA-Seq]	JT226	AML	non-responder	Diagnosis	P25	C1D1	FALSE
+GSM8464216	P25_C1D8 [RNA-Seq]	JT227	AML	non-responder	injected azacitidine x 7 days	P25	C1D8	TRUE
+GSM8464217	P13_C1D1 [RNA-Seq]	JT228	MDS	responder	Diagnosis	P13	C1D1	FALSE
+GSM8464218	P13_C1D8 [RNA-Seq]	JT229	MDS	responder	injected azacitidine x 7 days	P13	C1D8	TRUE
+GSM8464219	P13_C7D1 [RNA-Seq]	JT230	MDS	responder	injected azacitidine x 6 cycles plus with no drug	P13	C7D1	TRUE
+GSM8464220	P13_C7D22 [RNA-Seq]	JT231	MDS	responder	oral azacitidine x 21 days	P13	C7D22	TRUE
+GSM8464221	P21_C1D1 [RNA-Seq]	JT232	MDS	responder	Diagnosis	P21	C1D1	FALSE
+GSM8464222	P21_C1D8 [RNA-Seq]	JT233	MDS	responder	injected azacitidine x 7 days	P21	C1D8	TRUE
+GSM8464223	P21_C7D1 [RNA-Seq]	JT234	MDS	responder	injected azacitidine x 6 cycles plus with no drug	P21	C7D1	TRUE
+GSM8464224	P21_C7D22 [RNA-Seq]	JT235	MDS	responder	oral azacitidine x 21 days	P21	C7D22	TRUE

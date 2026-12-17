@@ -1,0 +1,288 @@
+gene	Tier	Tier_Short	probe	compartment	CHR	MAPINFO	Strand	UCSC_RefGene_Group	Relation_to_UCSC_CpG_Island	Enhancer	DHS
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg25712005	Enhancer	7	73443113	R	Body;Body;Body;Body;Body	""	TRUE	
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg09777237	Enhancer	7	73445236	R	Body;Body;Body;Body;Body	""	TRUE	
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05010648	Enhancer	7	73446865	R	Body;Body;Body;Body;Body	""	TRUE	TRUE
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg18109289	Enhancer	7	73457810	R	Body;Body;Body;Body;Body	""	TRUE	
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg08591998	Enhancer	7	73466006	F	Body;Body;Body;Body;Body	""	TRUE	TRUE
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19229215	Enhancer	7	73476337	F	Body;Body;Body;Body;Body	""	TRUE	
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg25712005	Gene_Body	7	73443113	R	Body;Body;Body;Body;Body	""	TRUE	
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg09777237	Gene_Body	7	73445236	R	Body;Body;Body;Body;Body	""	TRUE	
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05010648	Gene_Body	7	73446865	R	Body;Body;Body;Body;Body	""	TRUE	TRUE
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg18109289	Gene_Body	7	73457810	R	Body;Body;Body;Body;Body	""	TRUE	
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg08591998	Gene_Body	7	73466006	F	Body;Body;Body;Body;Body	""	TRUE	TRUE
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg15983182	Gene_Body	7	73474232	R	Body;Body;Body;Body;Body	""		TRUE
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg25729687	Gene_Body	7	73474235	R	Body;Body;Body;Body;Body	""		TRUE
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19229215	Gene_Body	7	73476337	F	Body;Body;Body;Body;Body	""	TRUE	
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg00817377	Promoter_NonCGI	7	73441057	F	TSS1500;TSS1500;TSS1500;TSS1500;TSS1500	""		
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg07951417	Promoter_NonCGI	7	73441538	F	TSS1500;TSS1500;TSS1500;TSS1500;TSS1500	""		
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg26153045	Promoter_NonCGI	7	73441834	F	TSS1500;TSS1500;TSS1500;TSS1500;TSS1500	""		
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg17314888	Promoter_NonCGI	7	73442282	F	TSS200;TSS200;TSS200;TSS200;TSS200	""		
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16735682	Promoter_NonCGI	7	73442353	R	TSS200;TSS200;TSS200;TSS200;TSS200	""		
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg03897712	Promoter_NonCGI	7	73442370	R	TSS200;TSS200;TSS200;TSS200;TSS200	""		
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg27360098	UTR5_1stExon	7	73442480	R	5'UTR;5'UTR;1stExon;1stExon;1stExon;5'UTR;5'UTR;5'UTR;1stExon;1stExon	""		
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg23129573	UTR5_1stExon	7	73442487	R	5'UTR;5'UTR;1stExon;1stExon;1stExon;5'UTR;5'UTR;5'UTR;1stExon;1stExon	""		
+ELN	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05822532	UTR5_1stExon	7	73442531	R	1stExon;1stExon;1stExon;1stExon;1stExon	""		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg17222452	Gene_Body	3	158289160	R	5'UTR;1stExon;1stExon;5'UTR;Body	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16449649	Gene_Body	3	158290728	F	5'UTR;5'UTR;Body	S_Shore		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg21839106	Gene_Body	3	158315980	F	Body;Body;Body	""		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg21074827	Promoter_CGI	3	158288837	F	TSS200;TSS200;TSS200	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19865133	Promoter_CGI	3	158288872	F	TSS200;TSS200;TSS200	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg21767902	Promoter_CGI	3	158288887	F	TSS200;TSS200;TSS200	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg07297582	Promoter_CGI	3	158288892	F	TSS200;TSS200;TSS200	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05743054	Promoter_CGI	3	158288903	F	TSS200;TSS200;TSS200	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg09371798	Promoter_CGI	3	158288944	R	TSS200;TSS200;TSS200	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19714489	Promoter_NonCGI	3	158288680	R	TSS1500;TSS1500;TSS1500	N_Shore		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg23065100	Promoter_NonCGI	3	158288695	R	TSS1500;TSS1500;TSS1500	N_Shore		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg01892874	Promoter_NonCGI	3	158288706	F	TSS1500;TSS1500;TSS1500	N_Shore		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16627395	UTR5_1stExon	3	158288958	R	5'UTR;1stExon;1stExon;5'UTR;1stExon;5'UTR	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg20182358	UTR5_1stExon	3	158289061	F	5'UTR;1stExon;1stExon;5'UTR;1stExon;5'UTR	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg17222452	UTR5_1stExon	3	158289160	R	5'UTR;1stExon;1stExon;5'UTR;Body	Island		
+MLF1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16449649	UTR5_1stExon	3	158290728	F	5'UTR;5'UTR;Body	S_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg02611934	Enhancer	13	88329407	F	Body	Island	TRUE	
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg24366314	Enhancer	13	88329680	R	Body	Island	TRUE	
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg02648941	Enhancer	13	88329884	F	Body	Island	TRUE	
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg06143522	Enhancer	13	88330200	F	Body	S_Shore	TRUE	
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg26168643	Gene_Body	13	88328009	R	Body	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16787483	Gene_Body	13	88328251	R	Body	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg24626752	Gene_Body	13	88328274	F	Body	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg09823859	Gene_Body	13	88328294	F	Body	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05757365	Gene_Body	13	88328471	F	Body	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg17376609	Gene_Body	13	88328813	F	Body	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg00525681	Gene_Body	13	88329151	R	Body	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg02611934	Gene_Body	13	88329407	F	Body	Island	TRUE	
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg24366314	Gene_Body	13	88329680	R	Body	Island	TRUE	
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg02648941	Gene_Body	13	88329884	F	Body	Island	TRUE	
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg06143522	Gene_Body	13	88330200	F	Body	S_Shore	TRUE	
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg00109076	Gene_Body	13	88330463	F	Body	S_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg26110710	Promoter_CGI	13	88323607	F	TSS1500	Island		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg21194448	Promoter_CGI	13	88323940	F	TSS1500	Island		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19391029	Promoter_CGI	13	88323992	F	TSS1500	Island		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg25081106	Promoter_CGI	13	88324169	F	TSS1500	Island		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg08492619	Promoter_CGI	13	88324193	F	TSS1500	Island		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg15461335	Promoter_CGI	13	88324432	F	TSS1500	Island		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg15778745	Promoter_CGI	13	88324570	R	TSS1500	Island		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg09083627	Promoter_CGI	13	88324597	R	TSS1500	Island		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16328172	Promoter_NonCGI	13	88323396	F	TSS1500	N_Shore		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg27151812	Promoter_NonCGI	13	88323452	R	TSS1500	N_Shore		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg17967577	Promoter_NonCGI	13	88324711	F	TSS200	N_Shore		TRUE
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg06682197	UTR5_1stExon	13	88324879	R	1stExon;5'UTR	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19109538	UTR5_1stExon	13	88325263	F	5'UTR	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg07710481	UTR5_1stExon	13	88325384	R	5'UTR	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16821446	UTR5_1stExon	13	88326244	R	5'UTR	N_Shore		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19577779	UTR5_1stExon	13	88326635	R	5'UTR	Island		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg12271981	UTR5_1stExon	13	88326752	F	5'UTR	Island		
+SLITRK5	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg04479219	UTR5_1stExon	13	88326918	F	5'UTR	Island		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg04875062	Enhancer	1	17305562	R	5'UTR;5'UTR;5'UTR;5'UTR	N_Shore	TRUE	
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg04236263	Enhancer	1	17305798	R	5'UTR;5'UTR;5'UTR;5'UTR	N_Shore	TRUE	
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg21304454	Gene_Body	1	17302859	F	Body;Body;Body;Body	N_Shelf		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg00031063	Gene_Body	1	17303752	R	Body;Body;Body;Body	N_Shelf		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg01728712	Gene_Body	1	17304434	F	Body;Body;Body;Body	N_Shelf		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05055766	Promoter_CGI	1	17307215	F	5'UTR;TSS200;5'UTR;TSS200	Island		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg03394122	Promoter_NonCGI	1	17307678	R	TSS1500;5'UTR;5'UTR;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg08477744	Promoter_NonCGI	1	17308032	R	TSS1500;5'UTR;1stExon;1stExon;5'UTR;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg12695612	Promoter_NonCGI	1	17308092	R	TSS1500;TSS200;TSS200;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg17744878	Promoter_NonCGI	1	17308158	R	TSS1500;TSS200;TSS200;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19306948	Promoter_NonCGI	1	17308206	R	TSS1500;TSS200;TSS200;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg10201923	Promoter_NonCGI	1	17308303	R	TSS1500;TSS1500;TSS1500;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16603059	Promoter_NonCGI	1	17308737	F	TSS1500;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg18679190	Promoter_NonCGI	1	17308781	R	TSS1500;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg15600437	Promoter_NonCGI	1	17309539	R	TSS1500;TSS1500	S_Shelf		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg04875062	UTR5_1stExon	1	17305562	R	5'UTR;5'UTR;5'UTR;5'UTR	N_Shore	TRUE	
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg04236263	UTR5_1stExon	1	17305798	R	5'UTR;5'UTR;5'UTR;5'UTR	N_Shore	TRUE	
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg02574421	UTR5_1stExon	1	17306627	F	5'UTR;5'UTR;5'UTR;5'UTR	Island		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05985737	UTR5_1stExon	1	17306885	F	5'UTR;5'UTR;5'UTR;5'UTR	Island		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16718986	UTR5_1stExon	1	17306967	F	5'UTR;5'UTR;5'UTR;5'UTR	Island		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05055766	UTR5_1stExon	1	17307215	F	5'UTR;TSS200;5'UTR;TSS200	Island		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg03394122	UTR5_1stExon	1	17307678	R	TSS1500;5'UTR;5'UTR;TSS1500	S_Shore		
+MFAP2	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg08477744	UTR5_1stExon	1	17308032	R	TSS1500;5'UTR;1stExon;1stExon;5'UTR;TSS1500	S_Shore		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg24217948	Enhancer	18	42261980	R	5'UTR;5'UTR	S_Shore	TRUE	
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16705273	Enhancer	18	42262885	F	5'UTR;5'UTR	S_Shelf	TRUE	
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg20090782	Enhancer	18	42323716	R	Body;Body	N_Shore	TRUE	
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg00037763	Gene_Body	18	42281763	F	Body;Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg19900989	Gene_Body	18	42321831	F	Body;Body	N_Shelf		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg20090782	Gene_Body	18	42323716	R	Body;Body	N_Shore	TRUE	
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg06614044	Gene_Body	18	42324631	F	Body;Body	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg03722909	Gene_Body	18	42324965	R	Body;Body	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg07015525	Gene_Body	18	42325086	R	Body;Body	S_Shore		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16663341	Gene_Body	18	42327562	R	Body;Body	S_Shelf		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg07505159	Gene_Body	18	42457141	R	Body;3'UTR	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg24776880	Gene_Body	18	42530692	F	Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05195700	Gene_Body	18	42530797	F	Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg20038204	Gene_Body	18	42530828	R	Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg25162588	Gene_Body	18	42530893	F	Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg15309045	Gene_Body	18	42530935	F	Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg22518079	Gene_Body	18	42531070	F	Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg02779164	Gene_Body	18	42531099	F	Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg03527663	Gene_Body	18	42531132	F	Body	""		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05672074	Gene_Body	18	42643290	F	Body	N_Shore		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg02717618	Promoter_CGI	18	42258984	F	TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg00698124	Promoter_CGI	18	42259037	F	TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg22263405	Promoter_CGI	18	42259244	F	TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg20263839	Promoter_CGI	18	42259560	R	TSS1500;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg23576842	Promoter_CGI	18	42259977	R	TSS200;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg13849552	Promoter_CGI	18	42260056	R	TSS200;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg15392269	Promoter_CGI	18	42260110	R	TSS200;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg17321214	Promoter_CGI	18	42260121	R	TSS200;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg20298895	Promoter_CGI	18	42260130	R	TSS200;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg06015645	Promoter_CGI	18	42260134	R	TSS200;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg20127035	Promoter_CGI	18	42260234	F	5'UTR;1stExon;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg06907842	Promoter_CGI	18	42260451	F	5'UTR;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05154615	Promoter_CGI	18	42260794	R	5'UTR;TSS200	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg20127035	UTR5_1stExon	18	42260234	F	5'UTR;1stExon;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg06907842	UTR5_1stExon	18	42260451	F	5'UTR;TSS1500	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg05154615	UTR5_1stExon	18	42260794	R	5'UTR;TSS200	Island		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg11696361	UTR5_1stExon	18	42260979	F	5'UTR;5'UTR;1stExon	S_Shore		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg15336196	UTR5_1stExon	18	42261241	R	5'UTR;5'UTR	S_Shore		
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg24217948	UTR5_1stExon	18	42261980	R	5'UTR;5'UTR	S_Shore	TRUE	
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg16705273	UTR5_1stExon	18	42262885	F	5'UTR;5'UTR	S_Shelf	TRUE	
+SETBP1	TierA_PRC2_DualLocked	Tier A: PRC2+DNAm Dual-Locked	cg27378216	UTR5_1stExon	18	42281171	R	5'UTR;5'UTR	""		
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg24499524	Enhancer	17	56356470	F	Body	Island	TRUE	TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg27456487	Gene_Body	17	56349062	R	Body	""		
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg04266202	Gene_Body	17	56352895	F	Body	N_Shelf		
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg00473501	Gene_Body	17	56354594	F	Body	N_Shore		TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg11151395	Gene_Body	17	56355299	R	Body	Island		TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg14619064	Gene_Body	17	56355331	R	Body	Island		TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg22331200	Gene_Body	17	56355362	R	Body	Island		TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg07110356	Gene_Body	17	56355431	R	Body	Island		TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg24499524	Gene_Body	17	56356470	F	Body	Island	TRUE	TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg08058156	Gene_Body	17	56356852	F	Body	Island		TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg02668773	Gene_Body	17	56356963	F	Body	Island		TRUE
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg02138358	Promoter_NonCGI	17	56358318	R	TSS200	S_Shore		
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg04988978	Promoter_NonCGI	17	56359578	R	TSS1500	S_Shelf		
+MPO	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg09421562	UTR5_1stExon	17	56357994	F	1stExon	S_Shore		
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg08572767	Enhancer	1	26644234	R	TSS200;5'UTR	""	TRUE	
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg00813993	Enhancer	1	26644493	R	5'UTR;1stExon;5'UTR	""	TRUE	
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16068833	Enhancer	1	26644515	R	5'UTR;1stExon	""	TRUE	
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg19743891	Gene_Body	1	26644573	F	1stExon;5'UTR;Body	""		
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16664472	Gene_Body	1	26644822	R	TSS200;Body	""		
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg19677267	Gene_Body	1	26645161	R	Body;TSS1500	""		
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg22517705	Gene_Body	1	26645313	F	Body;TSS1500	""		
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg19777853	Promoter_NonCGI	1	26643109	R	5'UTR;TSS1500	""		
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg12269498	Promoter_NonCGI	1	26643447	R	5'UTR;TSS1500	""		
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg08572767	Promoter_NonCGI	1	26644234	R	TSS200;5'UTR	""	TRUE	
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg00813993	UTR5_1stExon	1	26644493	R	5'UTR;1stExon;5'UTR	""	TRUE	
+CD52	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16068833	UTR5_1stExon	1	26644515	R	5'UTR;1stExon	""	TRUE	
+CALCRL	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg00449067	Enhancer	2	188269443	F	5'UTR	""	TRUE	
+CALCRL	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16628093	Enhancer	2	188274544	R	5'UTR	""	TRUE	
+CALCRL	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg21350115	Enhancer	2	188312833	F	1stExon;5'UTR	""	TRUE	
+CALCRL	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg10902514	Gene_Body	2	188211981	F	Body	""		
+CALCRL	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg00449067	UTR5_1stExon	2	188269443	F	5'UTR	""	TRUE	
+CALCRL	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16628093	UTR5_1stExon	2	188274544	R	5'UTR	""	TRUE	
+CALCRL	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg21350115	UTR5_1stExon	2	188312833	F	1stExon;5'UTR	""	TRUE	
+IFI44L	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg13304609	Promoter_NonCGI	1	79085162	R	TSS1500	""		
+IFI44L	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg06872964	Promoter_NonCGI	1	79085250	R	TSS1500	""		
+IFI44L	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg03607951	Promoter_NonCGI	1	79085586	F	TSS1500	""		
+IFI44L	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg17980508	Promoter_NonCGI	1	79085713	F	TSS1500	""		
+IFI44L	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg00855901	Promoter_NonCGI	1	79085765	F	TSS1500	""		
+IFI44L	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg27315157	UTR5_1stExon	1	79086197	R	5'UTR;1stExon	""		
+IFI44L	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg05696877	UTR5_1stExon	1	79088769	F	5'UTR	""		
+DPPA4	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg26441097	Gene_Body	3	109054344	R	Body	""		
+DPPA4	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg14836960	Promoter_NonCGI	3	109056618	R	TSS200	""		
+DPPA4	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg21750709	Promoter_NonCGI	3	109056897	R	TSS1500	""		
+DPPA4	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg12443195	Promoter_NonCGI	3	109057509	F	TSS1500	""		
+DPPA4	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg18560366	Promoter_NonCGI	3	109057564	F	TSS1500	""		
+DPPA4	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg07253829	UTR5_1stExon	3	109056349	R	1stExon	""		
+DPPA4	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg00487142	UTR5_1stExon	3	109056357	F	1stExon	""		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg14974749	Gene_Body	7	27181480	R	Body	N_Shore		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg20974609	Gene_Body	7	27181671	R	Body	N_Shore		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg11724970	Gene_Body	7	27182493	R	Body	N_Shore		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg05076221	Gene_Body	7	27182637	F	Body	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg01370449	Promoter_CGI	7	27183369	F	TSS200	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg04863892	Promoter_CGI	7	27183375	R	TSS200	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg19759481	Promoter_CGI	7	27183401	R	TSS200	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg12128839	Promoter_CGI	7	27183436	R	TSS200	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg02916332	Promoter_CGI	7	27183591	F	TSS1500	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg17569124	Promoter_CGI	7	27183643	R	TSS1500	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg02005600	Promoter_CGI	7	27183686	R	TSS1500	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg25307665	Promoter_CGI	7	27183694	R	TSS1500	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg14014955	Promoter_CGI	7	27183701	F	TSS1500	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg02646423	Promoter_CGI	7	27183794	R	TSS1500	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg20517050	Promoter_CGI	7	27183806	R	TSS1500	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg23204968	Promoter_CGI	7	27183816	R	TSS1500	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg05835726	Promoter_CGI	7	27183861	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg14058329	Promoter_CGI	7	27183946	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg03207666	Promoter_CGI	7	27183950	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg13512268	Promoter_CGI	7	27183973	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg23454797	Promoter_CGI	7	27183990	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg12015737	Promoter_CGI	7	27184030	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg08070327	Promoter_CGI	7	27184059	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg25506432	Promoter_CGI	7	27184065	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg14658493	Promoter_CGI	7	27184077	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg19196335	Promoter_CGI	7	27184094	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg09880291	Promoter_CGI	7	27184109	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg24389585	Promoter_CGI	7	27184125	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16997642	Promoter_CGI	7	27184159	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg20817131	Promoter_CGI	7	27184167	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg14013695	Promoter_CGI	7	27184176	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg25390165	Promoter_CGI	7	27184188	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg01323381	Promoter_CGI	7	27184264	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg19643053	Promoter_CGI	7	27184271	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg05774699	Promoter_CGI	7	27184316	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg26023912	Promoter_CGI	7	27184369	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg14882265	Promoter_CGI	7	27184375	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg17432857	Promoter_CGI	7	27184438	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg00969405	Promoter_CGI	7	27184441	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg07049592	Promoter_CGI	7	27184450	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg02106682	Promoter_CGI	7	27184461	F	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg03368099	Promoter_CGI	7	27184521	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg01748892	Promoter_CGI	7	27184667	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg13694927	Promoter_CGI	7	27184712	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg03744763	Promoter_CGI	7	27184737	R	TSS1500	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg23936031	UTR5_1stExon	7	27183133	F	1stExon	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg02248486	UTR5_1stExon	7	27183196	R	1stExon	Island		
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg25866143	UTR5_1stExon	7	27183262	F	5'UTR;1stExon	Island		TRUE
+HOXA5	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg09549073	UTR5_1stExon	7	27183274	F	5'UTR;1stExon	Island		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16473141	Enhancer	14	24641501	R	1stExon;1stExon;5'UTR;5'UTR	Island	TRUE	TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg18512948	Enhancer	14	24641706	R	1stExon;5'UTR;5'UTR	Island	TRUE	
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg01574481	Enhancer	14	24641852	R	Body;Body	Island	TRUE	
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg07004075	Enhancer	14	24649335	R	3'UTR;3'UTR	""	TRUE	TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg01574481	Gene_Body	14	24641852	R	Body;Body	Island	TRUE	
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg06351481	Gene_Body	14	24642219	F	Body;Body	Island		
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16094352	Gene_Body	14	24642317	R	Body;Body	S_Shore		
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg18168663	Gene_Body	14	24644504	F	Body;Body	S_Shelf		
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg18556834	Promoter_CGI	14	24641070	F	TSS200;TSS200	Island		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg19989295	Promoter_CGI	14	24641077	F	TSS200;TSS200	Island		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg18534491	Promoter_CGI	14	24641155	F	TSS200;TSS200	Island		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg03431846	Promoter_CGI	14	24641183	R	TSS200;TSS200	Island		
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg18628371	Promoter_CGI	14	24641189	R	TSS200;TSS200	Island		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16425038	Promoter_CGI	14	24641194	F	TSS200;TSS200	Island		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg07516252	Promoter_CGI	14	24641201	F	TSS200;TSS200	Island		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg05212664	Promoter_NonCGI	14	24639769	F	TSS1500;TSS1500	N_Shore		
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg24127861	Promoter_NonCGI	14	24640947	F	TSS1500;TSS1500	N_Shore		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg10137231	Promoter_NonCGI	14	24641021	R	TSS1500;TSS1500	N_Shore		TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg16473141	UTR5_1stExon	14	24641501	R	1stExon;1stExon;5'UTR;5'UTR	Island	TRUE	TRUE
+REC8	TierB_Conserved_CisSwitch	Tier B: Conserved Cis Switch	cg18512948	UTR5_1stExon	14	24641706	R	1stExon;5'UTR;5'UTR	Island	TRUE	
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg01839993	Gene_Body	10	74034644	R	Body	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg10592592	Gene_Body	10	74034663	R	Body	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg20897136	Gene_Body	10	74034667	R	Body	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg22068473	Promoter_CGI	10	74033403	R	TSS1500	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg25914663	Promoter_CGI	10	74033522	R	TSS200	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg13467950	Promoter_CGI	10	74033549	F	TSS200	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg25701781	Promoter_CGI	10	74033558	R	TSS200	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg06906682	Promoter_CGI	10	74033614	R	TSS200	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg10703496	Promoter_CGI	10	74033619	R	TSS200	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg16323491	Promoter_NonCGI	10	74032730	F	TSS1500	N_Shore		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg08388111	Promoter_NonCGI	10	74032820	R	TSS1500	N_Shore		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg10423113	Promoter_NonCGI	10	74032851	F	TSS1500	N_Shore		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg20088969	Promoter_NonCGI	10	74032886	R	TSS1500	N_Shore		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg02669349	Promoter_NonCGI	10	74032907	R	TSS1500	N_Shore		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg27144485	Promoter_NonCGI	10	74033095	F	TSS1500	N_Shore		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg18605441	UTR5_1stExon	10	74033756	F	1stExon;5'UTR	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg27106233	UTR5_1stExon	10	74033853	R	5'UTR	Island		
+DDIT4	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg07471565	UTR5_1stExon	10	74033885	R	5'UTR	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg05354929	Gene_Body	6	37138953	R	Body	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg20449483	Gene_Body	6	37139433	F	Body	Island		TRUE
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg17102069	Gene_Body	6	37139542	F	Body	S_Shore		TRUE
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg15655138	Gene_Body	6	37139981	F	Body	S_Shore		TRUE
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg04373205	Promoter_CGI	6	37137071	R	TSS1500	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg15689154	Promoter_CGI	6	37137227	F	TSS1500	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg02123547	Promoter_CGI	6	37137464	F	TSS1500	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg05530517	Promoter_CGI	6	37137733	R	TSS200	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg21769943	Promoter_CGI	6	37137738	R	TSS200	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg17746791	Promoter_CGI	6	37137740	R	TSS200	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg01629126	Promoter_CGI	6	37137753	R	TSS200	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg07820359	Promoter_CGI	6	37137819	F	TSS200	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg19582256	Promoter_CGI	6	37137824	F	TSS200	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg16570995	UTR5_1stExon	6	37138163	F	5'UTR;1stExon	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg25155006	UTR5_1stExon	6	37138205	F	5'UTR;1stExon	Island		
+PIM1	TierC_MethylStatic_Control	Tier C: Methyl-Static Control	cg01689029	UTR5_1stExon	6	37138238	F	5'UTR;1stExon	Island		

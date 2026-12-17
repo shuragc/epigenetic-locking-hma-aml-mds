@@ -1,0 +1,75 @@
+gsm	title	donor	status	gender	xenograft_pheno	stage	disease	pair_key
+GSM1548150	genomic DNA from HSC of normal bone marrow ID2748	BM2748	normal	male	HSC (Hematopoietic stem cells)	Normal_HSC	Normal	BM2748__Normal_HSC
+GSM1548151	genomic DNA from MPP of normal bone marrow ID2748	BM2748	normal	male	MPP (Multipotent progenitor cells)	Normal_MPP	Normal	BM2748__Normal_MPP
+GSM1548152	genomic DNA from L-MPP of normal bone marrow ID2748	BM2748	normal	male	L-MPP (Late-Multipotent progenitor cells)	Normal_LMPP	Normal	BM2748__Normal_LMPP
+GSM1548153	genomic DNA from CMP of normal bone marrow ID2748	BM2748	normal	male	CMP (Common myeloid progenitor)	Normal_CMP	Normal	BM2748__Normal_CMP
+GSM1548154	genomic DNA from GMP of normal bone marrow ID2748	BM2748	normal	male	GMP (Granulocyte-macrophage progenitor)	Normal_GMP	Normal	BM2748__Normal_GMP
+GSM1548155	genomic DNA from MEP of normal bone marrow ID2748	BM2748	normal	male	MEP (Megakaryocyte-erythroid progenitor)	Normal_MEP	Normal	BM2748__Normal_MEP
+GSM1548156	genomic DNA from HSC of normal bone marrow ID2710	BM2710	normal	female	HSC (Hematopoietic stem cells)	Normal_HSC	Normal	BM2710__Normal_HSC
+GSM1548157	genomic DNA from MPP of normal bone marrow ID2710	BM2710	normal	female	MPP (Multipotent progenitor cells)	Normal_MPP	Normal	BM2710__Normal_MPP
+GSM1548158	genomic DNA from L-MPP of normal bone marrow ID2710	BM2710	normal	female	L-MPP (Late-Multipotent progenitor cells)	Normal_LMPP	Normal	BM2710__Normal_LMPP
+GSM1548159	genomic DNA from CMP of normal bone marrow ID2710	BM2710	normal	female	CMP (Common myeloid progenitor)	Normal_CMP	Normal	BM2710__Normal_CMP
+GSM1548160	genomic DNA from GMP of normal bone marrow ID2710	BM2710	normal	female	GMP (Granulocyte-macrophage progenitor)	Normal_GMP	Normal	BM2710__Normal_GMP
+GSM1548161	genomic DNA from MEP of normal bone marrow ID2710	BM2710	normal	female	MEP (Megakaryocyte-erythroid progenitor)	Normal_MEP	Normal	BM2710__Normal_MEP
+GSM1548162	genomic DNA from HSC of normal bone marrow ID2712	BM2712	normal	male	HSC (Hematopoietic stem cells)	Normal_HSC	Normal	BM2712__Normal_HSC
+GSM1548163	genomic DNA from MPP of normal bone marrow ID2712	BM2712	normal	male	MPP (Multipotent progenitor cells)	Normal_MPP	Normal	BM2712__Normal_MPP
+GSM1548164	genomic DNA from L-MPP of normal bone marrow ID2712	BM2712	normal	male	L-MPP (Late-Multipotent progenitor cells)	Normal_LMPP	Normal	BM2712__Normal_LMPP
+GSM1548165	genomic DNA from CMP of normal bone marrow ID2712	BM2712	normal	male	CMP (Common myeloid progenitor)	Normal_CMP	Normal	BM2712__Normal_CMP
+GSM1548166	genomic DNA from GMP of normal bone marrow ID2712	BM2712	normal	male	GMP (Granulocyte-macrophage progenitor)	Normal_GMP	Normal	BM2712__Normal_GMP
+GSM1548167	genomic DNA from MEP of normal bone marrow ID2712	BM2712	normal	male	MEP (Megakaryocyte-erythroid progenitor)	Normal_MEP	Normal	BM2712__Normal_MEP
+GSM1548168	genomic DNA from HSC of normal bone marrow ID2753	BM2753	normal	female	HSC (Hematopoietic stem cells)	Normal_HSC	Normal	BM2753__Normal_HSC
+GSM1548169	genomic DNA from MPP of normal bone marrow ID2753	BM2753	normal	female	MPP (Multipotent progenitor cells)	Normal_MPP	Normal	BM2753__Normal_MPP
+GSM1548170	genomic DNA from L-MPP of normal bone marrow ID2753	BM2753	normal	female	L-MPP (Late-Multipotent progenitor cells)	Normal_LMPP	Normal	BM2753__Normal_LMPP
+GSM1548171	genomic DNA from CMP of normal bone marrow ID2753	BM2753	normal	female	CMP (Common myeloid progenitor)	Normal_CMP	Normal	BM2753__Normal_CMP
+GSM1548172	genomic DNA from GMP of normal bone marrow ID2753	BM2753	normal	female	GMP (Granulocyte-macrophage progenitor)	Normal_GMP	Normal	BM2753__Normal_GMP
+GSM1548173	genomic DNA from MEP of normal bone marrow ID2753	BM2753	normal	female	MEP (Megakaryocyte-erythroid progenitor)	Normal_MEP	Normal	BM2753__Normal_MEP
+GSM1548174	genomic DNA from HSC of normal bone marrow ID2627	BM2627	normal	male	HSC (Hematopoietic stem cells)	Normal_HSC	Normal	BM2627__Normal_HSC
+GSM1548175	genomic DNA from MPP of normal bone marrow ID2627	BM2627	normal	male	MPP (Multipotent progenitor cells)	Normal_MPP	Normal	BM2627__Normal_MPP
+GSM1548176	genomic DNA from L-MPP of normal bone marrow ID2627	BM2627	normal	male	L-MPP (Late-Multipotent progenitor cells)	Normal_LMPP	Normal	BM2627__Normal_LMPP
+GSM1548177	genomic DNA from CMP of normal bone marrow ID2627	BM2627	normal	male	CMP (Common myeloid progenitor)	Normal_CMP	Normal	BM2627__Normal_CMP
+GSM1548178	genomic DNA from MEP of normal bone marrow ID2627	BM2627	normal	male	MEP (Megakaryocyte-erythroid progenitor)	Normal_MEP	Normal	BM2627__Normal_MEP
+GSM1548179	genomic DNA from GMP of normal bone marrow ID2627	BM2627	normal	male	GMP (Granulocyte-macrophage progenitor)	Normal_GMP	Normal	BM2627__Normal_GMP
+GSM1548180	genomic DNA from CD34- of AML patient SU001	SU001	AML	female	BLAST (blast cells)	AML_Blast	AML	SU001__AML_Blast
+GSM1548181	genomic DNA from CD34+38+ of AML patient SU001	SU001	AML	female	BLAST (blast cells)	AML_LPC	AML	SU001__AML_LPC
+GSM1548182	genomic DNA from CD34+38- of AML patient SU001	SU001	AML	female	BLAST (blast cells)	AML_LSC	AML	SU001__AML_LSC
+GSM1548183	genomic DNA from CD34- of AML patient SU006	SU006	AML	female	BLAST (blast cells)	AML_Blast	AML	SU006__AML_Blast
+GSM1548184	genomic DNA from CD34+38+ of AML patient SU006	SU006	AML	female	BLAST (blast cells)	AML_LPC	AML	SU006__AML_LPC
+GSM1548185	genomic DNA from CD34+38- of AML patient SU006	SU006	AML	female	LSC (leukemia stem cells)	AML_LSC	AML	SU006__AML_LSC
+GSM1548186	genomic DNA from CD34- of AML patient SU008	SU008	AML	male	BLAST (blast cells)	AML_Blast	AML	SU008__AML_Blast
+GSM1548187	genomic DNA from CD34+38+ of AML patient SU008	SU008	AML	male	BLAST (blast cells)	AML_LPC	AML	SU008__AML_LPC
+GSM1548188	genomic DNA from CD34+38- of AML patient SU008	SU008	AML	male	BLAST (blast cells)	AML_LSC	AML	SU008__AML_LSC
+GSM1548189	genomic DNA from CD34- of AML patient SU029	SU029	AML	female	LSC (leukemia stem cells)	AML_Blast	AML	SU029__AML_Blast
+GSM1548190	genomic DNA from CD34+38+ of AML patient SU029	SU029	AML	female	LSC (leukemia stem cells)	AML_LPC	AML	SU029__AML_LPC
+GSM1548191	genomic DNA from CD34+38- of AML patient SU029	SU029	AML	female	LSC (leukemia stem cells)	AML_LSC	AML	SU029__AML_LSC
+GSM1548192	genomic DNA from CD34- of AML patient SU032	SU032	AML	male	BLAST (blast cells)	AML_Blast	AML	SU032__AML_Blast
+GSM1548193	genomic DNA from CD34+38+ of AML patient SU032	SU032	AML	male	BLAST (blast cells)	AML_LPC	AML	SU032__AML_LPC
+GSM1548194	genomic DNA from CD34+38- of AML patient SU032	SU032	AML	male	BLAST (blast cells)	AML_LSC	AML	SU032__AML_LSC
+GSM1548195	genomic DNA from CD34- of AML patient SU035	SU035	AML	male	LSC (leukemia stem cells)	AML_Blast	AML	SU035__AML_Blast
+GSM1548196	genomic DNA from CD34+38+ of AML patient SU035	SU035	AML	male	BLAST (blast cells)	AML_LPC	AML	SU035__AML_LPC
+GSM1548197	genomic DNA from CD34+38- of AML patient SU035	SU035	AML	male	LSC (leukemia stem cells)	AML_LSC	AML	SU035__AML_LSC
+GSM1548198	genomic DNA from CD34- of AML patient SU036	SU036	AML	female	BLAST (blast cells)	AML_Blast	AML	SU036__AML_Blast
+GSM1548199	genomic DNA from CD34+38+ of AML patient SU036	SU036	AML	female	BLAST (blast cells)	AML_LPC	AML	SU036__AML_LPC
+GSM1548200	genomic DNA from CD34+38- of AML patient SU036	SU036	AML	female	BLAST (blast cells)	AML_LSC	AML	SU036__AML_LSC
+GSM1548201	genomic DNA from CD34- of AML patient SU042	SU042	AML	female	LSC (leukemia stem cells)	AML_Blast	AML	SU042__AML_Blast
+GSM1548202	genomic DNA from CD34+38+ of AML patient SU042	SU042	AML	female	LSC (leukemia stem cells)	AML_LPC	AML	SU042__AML_LPC
+GSM1548203	genomic DNA from CD34+38- of AML patient SU042	SU042	AML	female	LSC (leukemia stem cells)	AML_LSC	AML	SU042__AML_LSC
+GSM1548204	genomic DNA from CD34- of AML patient SU046	SU046	AML	female	LSC (leukemia stem cells)	AML_Blast	AML	SU046__AML_Blast
+GSM1548205	genomic DNA from CD34+38+ of AML patient SU046	SU046	AML	female	LSC (leukemia stem cells)	AML_LPC	AML	SU046__AML_LPC
+GSM1548206	genomic DNA from CD34- of AML patient SU056	SU056	AML	male	BLAST (blast cells)	AML_Blast	AML	SU056__AML_Blast
+GSM1548207	genomic DNA from CD34+38+ of AML patient SU056	SU056	AML	male	LSC (leukemia stem cells)	AML_LPC	AML	SU056__AML_LPC
+GSM1548208	genomic DNA from CD34+38- of AML patient SU056	SU056	AML	male	LSC (leukemia stem cells)	AML_LSC	AML	SU056__AML_LSC
+GSM1548209	genomic DNA from CD34+38+ of AML patient SU014	SU014	AML	male	BLAST (blast cells)	AML_LPC	AML	SU014__AML_LPC
+GSM1548210	genomic DNA from CD34+38- of AML patient SU014	SU014	AML	male	BLAST (blast cells)	AML_LSC	AML	SU014__AML_LSC
+GSM1548211	genomic DNA from CD34- of AML patient SU014	SU014	AML	male	BLAST (blast cells)	AML_Blast	AML	SU014__AML_Blast
+GSM1548212	genomic DNA from CD34+38- of AML patient SU266	SU266	AML	male	LSC (leukemia stem cells)	AML_LSC	AML	SU266__AML_LSC
+GSM1548213	genomic DNA from CD34+38+ of AML patient SU266	SU266	AML	male	LSC (leukemia stem cells)	AML_LPC	AML	SU266__AML_LPC
+GSM1548214	genomic DNA from CD34- of AML patient SU266	SU266	AML	male	BLAST (blast cells)	AML_Blast	AML	SU266__AML_Blast
+GSM1548215	genomic DNA from CD34+38- of AML patient SU267	SU267	AML	male	LSC (leukemia stem cells)	AML_LSC	AML	SU267__AML_LSC
+GSM1548216	genomic DNA from CD34+38+ of AML patient SU267	SU267	AML	male	LSC (leukemia stem cells)	AML_LPC	AML	SU267__AML_LPC
+GSM1548217	genomic DNA from CD34- of AML patient SU267	SU267	AML	male	BLAST (blast cells)	AML_Blast	AML	SU267__AML_Blast
+GSM1548218	genomic DNA from CD34+38- of AML patient SU302	SU302	AML	male	LSC (leukemia stem cells)	AML_LSC	AML	SU302__AML_LSC
+GSM1548219	genomic DNA from CD34+38+ of AML patient SU302	SU302	AML	male	LSC (leukemia stem cells)	AML_LPC	AML	SU302__AML_LPC
+GSM1548220	genomic DNA from CD34- of AML patient SU302	SU302	AML	male	BLAST (blast cells)	AML_Blast	AML	SU302__AML_Blast
+GSM1548221	genomic DNA from CD34+38- of AML patient SU306	SU306	AML	male	LSC (leukemia stem cells)	AML_LSC	AML	SU306__AML_LSC
+GSM1548222	genomic DNA from CD34+38+ of AML patient SU306	SU306	AML	male	BLAST (blast cells)	AML_LPC	AML	SU306__AML_LPC
+GSM1548223	genomic DNA from CD34- of AML patient SU306	SU306	AML	male	BLAST (blast cells)	AML_Blast	AML	SU306__AML_Blast

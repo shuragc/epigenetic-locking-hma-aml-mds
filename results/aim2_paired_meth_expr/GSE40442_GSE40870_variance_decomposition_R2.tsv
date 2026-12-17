@@ -1,0 +1,6 @@
+Model	R2	Adj_R2	n_genes
+M1: Cis Delta-Meth only (5 compartments)	0.0121	-3e-04	406
+M2: Cis Delta-Meth + Baseline Meth (5 compartments)	0.0316	0.0071	406
+M3: Shared Cytotoxic/Stress Response only (AraC Delta-Expr)	0.2115	0.2096	406
+M4: AraC Delta-Expr + Cis Delta-Meth (Full)	0.218	0.2062	406
+M5: DAC-Specific Delta-Expr (DAC - AraC) explained by Cis Delta-Meth	0.0094	-0.003	406

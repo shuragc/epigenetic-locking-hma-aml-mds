@@ -1,0 +1,34 @@
+{
+  "title": "Clonal Epigenetic Locking and Trans-Dominant Hypomethylating Agent Attribution Across Normal Hematopoiesis, MDS, and AML",
+  "upload_type": "software",
+  "description": "Reproducible multi-scale bulk and single-cell R/Python analysis code, harmonized summary tables, and figure-generation pipelines integrating 16 human cohorts (1,794 adult AML survival meta-analysis patients, paired AML and primary MDS CD34+ methylome-transcriptome profiles, 829,642 single-cell transcriptomes, 638 normal single-cell methylomes, four pre-/post-HMA paired cohorts including 177 joint scNMT-seq single cells, a 74-patient clinical venetoclax plus HMA validation cohort, and a 166-sample external high-risk MDS/sAML azacitidine methylation cohort).",
+  "creators": [
+    {
+      "name": "Guo, Chao",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital",
+      "orcid": "0000-0003-3729-4594"
+    },
+    {
+      "name": "Gao, Ya-yue",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Li, Zhen-ling",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    }
+  ],
+  "keywords": [
+    "Acute myeloid leukemia",
+    "Myelodysplastic syndromes",
+    "DNA methylation",
+    "Hypomethylating agents",
+    "Azacitidine",
+    "Decitabine",
+    "Single-cell multi-omics",
+    "scNMT-seq",
+    "PRC2",
+    "EZH2",
+    "Venetoclax"
+  ],
+  "license": "mit"
+}
