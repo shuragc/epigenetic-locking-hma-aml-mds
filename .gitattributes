@@ -1,0 +1,7 @@
+# Keep Zenodo archive focused on reproducible code, processed tables, and figures
+# (avoid duplicating large R binary caches and packaged submission bundles in zip archive)
+*.rds export-ignore
+manuscript/Nature_Communications_Submission/ export-ignore
+manuscript/Leukemia_Submission/ export-ignore
+manuscript/Main_Figures/ export-ignore
+manuscript/Supplementary_Figures/ export-ignore
