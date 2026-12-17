@@ -1,7 +1,13 @@
-# Keep Zenodo archive focused on reproducible code, processed tables, and figures
-# (avoid duplicating large R binary caches and packaged submission bundles in zip archive)
+# Keep Zenodo software archive concise (<5 MB) for reliable archival while
+# retaining 100% of reproducible scripts, core summary tables, master 629-gene atlas,
+# Supplementary Tables S1-S8 workbook, verified references, and docs.
+# Full intermediate binary caches (.rds), compressed cohort matrices (.tsv.gz),
+# and rendered figures remain accessible in the linked GitHub repository.
 *.rds export-ignore
+*.tsv.gz export-ignore
+figures/ export-ignore
 manuscript/Nature_Communications_Submission/ export-ignore
 manuscript/Leukemia_Submission/ export-ignore
 manuscript/Main_Figures/ export-ignore
 manuscript/Supplementary_Figures/ export-ignore
+manuscript/*.docx export-ignore
