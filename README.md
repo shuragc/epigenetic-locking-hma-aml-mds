@@ -1,7 +1,7 @@
 # Clonal Epigenetic Locking and Trans-Dominant Hypomethylating Agent Attribution Across Normal Hematopoiesis, MDS, and AML
 
 <!-- ZENODO-DOI-BADGE:START -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25327397.svg)](https://doi.org/10.5281/zenodo.25327397)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25327486.svg)](https://doi.org/10.5281/zenodo.25327486)
 <!-- ZENODO-DOI-BADGE:END -->
 
 Multi-scale bulk and single-cell epigenomic–transcriptomic analysis codebase and processed resource atlas investigating DNA methylation heterogeneity, hypomethylating agent (HMA: azacitidine and decitabine) transcriptional variance attribution, and pathological methylation–transcription rewiring across normal human hematopoiesis, myelodysplastic syndromes (MDS), and acute myeloid leukemia (AML).
